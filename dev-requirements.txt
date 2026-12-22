@@ -60,7 +60,7 @@ cryptography==50.0.1
     # via
     #   -r requirements.txt
     #   paramiko
-docutils==0.17.1
+docutils==0.23.1
     # via
     #   -r requirements.txt
     #   sphinx
